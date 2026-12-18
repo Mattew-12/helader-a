@@ -1,0 +1,115 @@
+:root {
+  --pink: #E8A0BF;
+  --cream: #FFF6E9;
+  --brown: #4A2C2A;
+  --mint: #B8E0D2;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--cream);
+  color: var(--brown);
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: var(--pink);
+}
+
+header p {
+  color: #8a6b68;
+  margin-top: 4px;
+}
+
+.flavors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(74, 44, 42, 0.08);
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.card .price {
+  color: #8a6b68;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.card button {
+  background: var(--pink);
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.card button:active {
+  transform: scale(0.96);
+}
+
+.cart {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(74, 44, 42, 0.08);
+}
+
+.cart h2 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+#cart-list {
+  list-style: none;
+  margin-bottom: 12px;
+}
+
+#cart-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--cream);
+}
+
+.total {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+#clear-btn {
+  background: var(--mint);
+  color: var(--brown);
+  border: none;
+  border-radius: 999px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
